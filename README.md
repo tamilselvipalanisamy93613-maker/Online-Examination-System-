@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225040460
+# Name: Tamilselvi P
+# Date: 01.12.2026
 
 
 # AIM:
@@ -39,6 +39,7 @@ Specifying the context and requirements of a system
 
 
 
+<img width="1236" height="952" alt="image" src="https://github.com/user-attachments/assets/5561a111-64bd-4505-93df-62795884be11" />
 
 
 
@@ -57,6 +58,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="1230" height="952" alt="image" src="https://github.com/user-attachments/assets/a03f08b7-eca2-44c0-a377-9db239eceaf2" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -65,6 +67,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="1232" height="942" alt="image" src="https://github.com/user-attachments/assets/8d3efe8d-e2d0-44fc-896f-9aaa9e04b713" />
 
 
 
@@ -79,6 +82,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1227" height="950" alt="image" src="https://github.com/user-attachments/assets/09bdadd5-c06a-4583-98e7-6d7deb09bb13" />
 
 
 
@@ -97,6 +101,7 @@ Describe the steps performed in a UML use case.
 
 
 
+<img width="1217" height="950" alt="image" src="https://github.com/user-attachments/assets/97b51572-3604-4808-942d-bb6f9fccdc4d" />
 
 
 # SEQUENCE DIAGRAM
@@ -117,6 +122,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+<img width="1232" height="952" alt="image" src="https://github.com/user-attachments/assets/a1084081-03c9-44b6-be27-5f0c7bb70cff" />
 
 
 
